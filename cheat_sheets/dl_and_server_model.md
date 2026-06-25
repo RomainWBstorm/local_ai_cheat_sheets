@@ -107,7 +107,6 @@ Dans le navigateur → `http://localhost:8090` :
 
 ![Configuration URL OpenAI](assets/003_oi_openai_url_config.png)
 
-
 > Via Docker : <https://docs.openwebui.com/getting-started/quick-start/>
 
 ## Pièges fréquents
